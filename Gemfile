@@ -10,7 +10,7 @@ gem 'sqlite3', '~> 1.4'
 # Use Puma as the app server
 gem 'puma', '~> 6.0'
 # Use SCSS for stylesheets
-gem 'sass-rails', '>= 6'
+
 # Transpile app-like JavaScript. Read more: https://github.com/rails/webpacker
 gem 'webpacker', '>= 4.0'
 # Turbolinks makes navigating your web application faster. Read more: https://github.com/turbolinks/turbolinks
@@ -57,3 +57,17 @@ gem "importmap-rails", "~> 2.2"
 
 gem 'turbo-rails'
 gem 'stimulus-rails'
+
+gem "sass-rails", "~>5.0"
+gem "bootstrap-sass", "~>3.3.6"
+gem "jquery-rails"
+gem "jquery-ui-rails"
+
+gem "minitest", "< 6"
+
+gem "pry-rails"
+gem "rails-i18n"
+
+gem 'ransack'
+
+gem 'devise'
